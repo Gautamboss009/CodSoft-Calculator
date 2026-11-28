@@ -1,0 +1,121 @@
+@import url('https://googleapis.com');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    user-select: none;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #111215;
+    background-image: 
+        radial-gradient(circle at 50% 50%, rgba(255, 107, 43, 0.14) 0%, transparent 55%),
+        radial-gradient(#2c2e35 1.2px, transparent 1.2px);
+    background-size: 100% 100%, 24px 24px;
+}
+
+.calc-wrapper {
+    background: #1c1d21;
+    width: 340px;
+    padding: 24px;
+    border-radius: 28px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6),
+                inset 0 1px 1px rgba(255, 255, 255, 0.1);
+}
+
+.screen {
+    background: #141518;
+    border-radius: 18px;
+    padding: 18px 20px;
+    margin-bottom: 22px;
+    text-align: right;
+    border: 1px solid #2a2c32;
+}
+
+.history-text {
+    color: #7c808d;
+    font-size: 14px;
+    min-height: 20px;
+    margin-bottom: 4px;
+    letter-spacing: 0.5px;
+    overflow: hidden;
+}
+
+#display {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #f8f9fa;
+    font-size: 36px;
+    font-weight: 700;
+    text-align: right;
+}
+
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.key {
+    height: 60px;
+    border: none;
+    border-radius: 16px;
+    background: #27292f;
+    color: #f1f3f5;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 0 #141518;
+    transition: transform 0.08s ease, background 0.15s ease, box-shadow 0.08s ease;
+}
+
+.key:hover {
+    background: #32353d;
+}
+
+.key:active {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 #141518;
+}
+
+.key.action {
+    background: #343740;
+    color: #adb5bd;
+}
+
+.key.action:hover {
+    background: #3f434e;
+    color: #ffffff;
+}
+
+.key.op {
+    background: #2d2622;
+    color: #ff7b39;
+    font-size: 24px;
+}
+
+.key.op:hover {
+    background: #3b312b;
+}
+
+.key.equals {
+    background: #ff6b2b;
+    color: #ffffff;
+    box-shadow: 0 4px 0 #b84412;
+}
+
+.key.equals:hover {
+    background: #ff7c43;
+}
+
+.key.equals:active {
+    box-shadow: 0 1px 0 #b84412;
+}
